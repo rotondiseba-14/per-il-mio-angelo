@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    >
+
+    <meta
+        name="theme-color"
+        content="#020204"
+    >
+
+    <title>Per il mio angelo ❤️</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <!-- =========================================
+         SFONDO GENERALE
+    ========================================== -->
+
+    <div
+        id="background"
+        aria-hidden="true"
+    ></div>
+
+    <div
+        id="ambientGlow"
+        aria-hidden="true"
+    ></div>
+
+    <!-- Canvas principale:
+         particelle iniziali, cuore ed esplosione -->
+    <canvas
+        id="particleCanvas"
+        aria-hidden="true"
+    ></canvas>
+
+    <!-- Canvas finale:
+         scintille e atmosfera cinematografica -->
+    <canvas
+        id="finalCanvas"
+        aria-hidden="true"
+    ></canvas>
+
+
+    <!-- =========================================
+         SCENA 1 — INTRO
+    ========================================== -->
+
+    <section
+        id="introScene"
+        class="scene active"
+        aria-labelledby="introMessage"
+    >
+
+        <div class="sceneContent introContent">
+
+            <p
+                id="introMessage"
+                class="introMessage"
+            >
+                Qualcosa di speciale sta per iniziare...
+            </p>
+
+            <h1
+                id="introTitle"
+                class="introTitle"
+            >
+                Per il mio angelo
+            </h1>
+
+            <button
+                id="heartButton"
+                class="heartButton"
+                type="button"
+                aria-label="Tocca il cuore per continuare"
+            >
+                <span
+                    class="heartButtonGlow"
+                    aria-hidden="true"
+                ></span>
+
+                <span
+                    class="heartButtonIcon"
+                    aria-hidden="true"
+                >
+                    ♡
+                </span>
+            </button>
+
+            <p
+                id="touchMessage"
+                class="touchMessage"
+            >
+                Tocca il cuore
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         SCENA 2 — PREPARATI
+    ========================================== -->
+
+    <section
+        id="prepareScene"
+        class="scene"
+        aria-labelledby="prepareTitle"
+    >
+
+        <div class="sceneContent prepareContent">
+
+            <div
+                class="prepareParticles"
+                aria-hidden="true"
+            ></div>
+
+            <h2
+                id="prepareTitle"
+                class="prepareTitle"
+            >
+                Preparati...
+            </h2>
+
+            <span
+                class="prepareHeart"
+                aria-hidden="true"
+            >
+                ♡
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         SCENA 3 — LUCE CINEMATOGRAFICA
+    ========================================== -->
+
+    <section
+        id="lightScene"
+        class="scene"
+        aria-hidden="true"
+    >
+
+        <div class="lightStage">
+
+            <div class="verticalLight"></div>
+
+            <div class="horizontalLight"></div>
+
+            <div class="lightCore"></div>
+
+            <div class="lightReflection"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         SCENA 4 — FRASI CHE FORMANO IL CUORE
+    ========================================== -->
+
+    <section
+        id="phraseHeartScene"
+        class="scene"
+        aria-labelledby="phraseHeartLabel"
+    >
+
+        <div class="phraseSceneContent">
+
+            <p
+                id="phraseHeartLabel"
+                class="visuallyHidden"
+            >
+                Un cuore formato da messaggi dedicati a Beatrice
+            </p>
+
+            <div
+                id="phraseHeart"
+                class="phraseHeart"
+                aria-hidden="true"
+            ></div>
+
+            <div
+                id="phraseGlow"
+                class="phraseGlow"
+                aria-hidden="true"
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         SCENA 5 — MESSAGGIO FINALE
+    ========================================== -->
+
+    <section
+        id="finalScene"
+        class="scene"
+        aria-labelledby="finalTitle"
+    >
+
+        <div class="finalStage">
+
+            <div
+                class="finalHorizon"
+                aria-hidden="true"
+            ></div>
+
+            <div
+                class="finalReflection"
+                aria-hidden="true"
+            ></div>
+
+            <div class="finalContent">
+
+                <h2
+                    id="finalTitle"
+                    class="finalTitle"
+                >
+                    <span>Domani</span>
+                    <span>spaccherai baby</span>
+                </h2>
+
+                <p class="finalDedication">
+                    Per il mio angelo
+                    <span aria-hidden="true">♡</span>
+                </p>
+
+                <p
+                    id="finalSentence"
+                    class="finalSentence"
+                >
+                    fuori dalla porta,<br>
+                    ci saremo solo noi piccola
+                </p>
+
+                <div
+                    class="finalHearts"
+                    aria-hidden="true"
+                >
+                    <span>♡</span>
+                    <span>♡</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FLASH DI TRANSIZIONE
+    ========================================== -->
+
+    <div
+        id="screenFlash"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- =========================================
+         CONTROLLI FINALI
+    ========================================== -->
+
+    <button
+        id="replayButton"
+        class="replayButton"
+        type="button"
+        aria-label="Riproduci nuovamente l'animazione"
+    >
+        Ricomincia
+    </button>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
